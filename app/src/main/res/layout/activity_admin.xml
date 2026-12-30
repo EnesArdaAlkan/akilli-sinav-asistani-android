@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/adminRoot"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#0F172A"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="20dp">
+
+        <TextView
+            android:id="@+id/tvAdminTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerVertical="true"
+            android:text="Admin Yönetim Paneli"
+            android:textColor="#F8FAFC"
+            android:textSize="22sp"
+            android:textStyle="bold" />
+
+        <include
+            layout="@layout/view_theme_switch"
+            android:layout_width="76dp"
+            android:layout_height="38dp"
+            android:layout_alignParentEnd="true" />
+    </RelativeLayout>
+
+    <TextView
+        android:id="@+id/tvAdminDesc"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="12dp"
+        android:text="Öğrencilerin rastgele soru çözebilmesi için hazır doküman metni ekleyin:"
+        android:textColor="#94A3B8"
+        android:textSize="14sp" />
+
+    <EditText
+        android:id="@+id/etAdminCourseName"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:layout_marginBottom="10dp"
+        android:background="#1E293B"
+        android:hint="Ders Adı (Örn: Mobil Programlama)"
+        android:paddingHorizontal="12dp"
+        android:textColor="#F8FAFC"
+        android:textColorHint="#64748B" />
+
+    <EditText
+        android:id="@+id/etAdminDocContent"
+        android:layout_width="match_parent"
+        android:layout_height="180dp"
+        android:layout_marginBottom="16dp"
+        android:background="#1E293B"
+        android:gravity="top"
+        android:hint="Kavram: Açıklama formatında ders notu girin..."
+        android:padding="12dp"
+        android:textColor="#F8FAFC"
+        android:textColorHint="#64748B" />
+
+    <Button
+        android:id="@+id/btnSaveAdminDoc"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:layout_marginBottom="12dp"
+        android:backgroundTint="#10B981"
+        android:text="Dokümanı Sisteme Kaydet"
+        android:textAllCaps="false"
+        android:textColor="#FFFFFF"
+        android:textStyle="bold" />
+
+    <Button
+        android:id="@+id/btnGoStudentView"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:backgroundTint="#3B82F6"
+        android:text="Öğrenci Ekranını Test Et"
+        android:textAllCaps="false"
+        android:textColor="#FFFFFF" />
+
+    <Button
+        android:id="@+id/btnShowUsers"
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:layout_marginTop="16dp"
+        android:backgroundTint="#8B5CF6"
+        android:text="Kayıtlı Kullanıcı Bilgileri"
+        android:textAllCaps="false"
+        android:textColor="#FFFFFF"
+        android:textSize="16sp"
+        android:textStyle="bold" />
+
+    <ListView
+        android:id="@+id/lvAdminUsers"
+        android:layout_width="match_parent"
+        android:layout_height="280dp"
+        android:layout_marginTop="12dp"
+        android:background="#FFFFFF"
+        android:divider="#0F172A"
+        android:dividerHeight="3dp"
+        android:padding="8dp"
+        android:visibility="gone" />
+
+</LinearLayout>
